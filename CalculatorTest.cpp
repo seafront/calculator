@@ -4,7 +4,7 @@
 class CalculatorTest : public ::testing::Test {
 protected:
     Calculator calc;
-}    
+};
 
 // Addition tests
 TEST_F(CalculatorTest, AddPositiveNumbers) {
@@ -77,3 +77,4 @@ TEST_F(CalculatorTest, DivideByZeroThrows) {
 int main(int argc, char **argv) {
     ::testing::InitGoogleTest(&argc, argv);
     return RUN_ALL_TESTS();
+}
