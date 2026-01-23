@@ -14,3 +14,9 @@ build/
 # Binaries
 calculator
 calculator_test
+
+# Coverage
+coverage-report/
+*.gcda
+*.gcno
+*.info
